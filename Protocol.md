@@ -277,11 +277,11 @@ Auth-Request Sequence Number [32 Bit]:<br/>
 
 ## State charts
 ### FileClient
-![FileClient state chart](./FileClientStateChart.svg)
+![FileClient state chart](https://github.com/COM8/protocol-assignment-1/raw/master/specification_2/FileClientStateChart.svg)
 
 ### FileServer
 The server it selfe is stateless but it has ```FileServerClient``` objects with the following state chart:
-![FileServerClient state chart](./FileServerClientStateChart.svg)
+![FileServerClient state chart](https://github.com/COM8/protocol-assignment-1/raw/master/specification_2/FileServerClientStateChart.svg)
 
 ## Process example
 
