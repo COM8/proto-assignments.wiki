@@ -14,5 +14,5 @@ It's parameters are:
 * a := The length of the FID (path + filename)
 * z := The length of the password
 To visualize it we fixed a and z (a = 40, z = 8). 
-![Send bytes vs Bytes](https://github.com/COM8/protocol-assignment-1/raw/benchmark/plot/sendbytesfunction.png)
+![Send bytes vs Bytes](https://github.com/COM8/proto-assignments/raw/benchmark/plot/sendbytesfunction.png)
 We also added a linear reference function to the plot. In this graph you can see that the send bytes grow linear with the file size.
