@@ -2,8 +2,8 @@
 We support user authentication with username and password.
 
 ### DoS protection
-To prevent DoS attacks we make sure the send [`Client-Hello-Handshake`](https://github.com/COM8/protocol-assignment-1/wiki/Protocol#client-hello-handshake) message is always larger than the [`Server-Hello-Handshake`](https://github.com/COM8/protocol-assignment-1/wiki/Protocol#server-hello-handshake) message.
-We fill up the [`Client-Hello-Handshake`](https://github.com/COM8/protocol-assignment-1/wiki/Protocol#client-hello-handshake) message with random bits so it is always 1000 bits long.
+To prevent DoS attacks we make sure the send [`Client-Hello-Handshake`](https://github.com/COM8/proto-assignments/wiki/Protocol#client-hello-handshake) message is always larger than the [`Server-Hello-Handshake`](https://github.com/COM8/proto-assignments/wiki/Protocol#server-hello-handshake) message.
+We fill up the [`Client-Hello-Handshake`](https://github.com/COM8/proto-assignments/wiki/Protocol#client-hello-handshake) message with random bits so it is always 1000 bits long.
 
 ### Multi-way handshake
 For the key-exchange we use the Diffie-Hellman key-exchange.
@@ -33,7 +33,7 @@ Diffie-Hellman algorithm relies on *discrete logarithm problem.* It is very hard
 More info can be found at: [Wiki Link](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange)
 
 ### Encryption
-We encrypt all messages with a asymmetric encryption [(Implementation)](https://github.com/COM8/protocol-assignment-1/tree/master/src/sec).
+We encrypt all messages with a asymmetric encryption [(Implementation)](https://github.com/COM8/proto-assignments/tree/master/src/sec).
 Because we forgot to enable the encryption again, all messages get send unencrypted.
 
 ### Man-in-the-Middle attacks
